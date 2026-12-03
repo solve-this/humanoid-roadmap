@@ -1,6 +1,42 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+    "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-02T22:37:42.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "positive"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "title": "Enchanted Tools enters liquidation, seeks buyer",
+    "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-02T17:34:07.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "title": "RealSense left one big company. Why is it joining another?",
+    "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-02T13:00:33.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "title": "Top 10 robotics stories of November 2026",
     "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
     "source": "The Robot Report",
@@ -3767,114 +3803,6 @@
     "url": "https://www.therobotreport.com/robot-com-partners-sodexo-rolls-out-more-sidewalk-delivery-robots/",
     "source": "The Robot Report",
     "publishedAt": "2026-09-04T14:15:23.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Medtronic invests $700M in surgical partner Cornerstone Robotics",
-    "url": "https://www.therobotreport.com/medtronic-invests-700m-in-surgical-partner-cornerstone-robotics/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-03T18:53:54.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "JAKA hits Teradyne Robotics back over patent dispute",
-    "url": "https://www.therobotreport.com/jaka-hits-teradyne-robotics-back-over-patent-dispute/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-03T17:44:20.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "NVIDIA plans to acquire Hugging Face and keep AI development platform open",
-    "url": "https://www.therobotreport.com/nvidia-to-acquire-hugging-face-and-keep-ai-develpment-platform-open/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-03T15:28:02.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVj",
-    "title": "Protecting Dynamic Industrial Robot Cable Carriers",
-    "url": "https://spectrum.ieee.org/industrial-robot-cable-carrier-protection",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-09-03T12:18:21.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "negative"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNo",
-    "title": "Amazon’s Zoox expands its robotaxi service to Las Vegas airport",
-    "url": "https://techcrunch.com/2026/09/03/amazons-zoox-expands-its-robotaxi-service-to-las-vegas-airport/",
-    "source": "TechCrunch",
-    "publishedAt": "2026-09-03T12:12:56.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVj",
-    "title": "The Best Way to Explore Lunar Craters Is a Giant Robot Ball",
-    "url": "https://spectrum.ieee.org/moon-ball-robot",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-09-03T12:00:01.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "positive"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "PlusAI to take autonomous trucking public via a SPAC deal",
-    "url": "https://www.therobotreport.com/plusai-takes-autonomous-trucking-public-via-spac-deal/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-03T10:00:14.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNo",
-    "title": "Palo Alto Networks paid $500M for Thrive-backed Console, sources say",
-    "url": "https://techcrunch.com/2026/09/02/palo-alto-networks-paid-500m-for-thrive-backed-console-sources-say/",
-    "source": "TechCrunch",
-    "publishedAt": "2026-09-02T22:44:56.000Z",
-    "keywords": [
-      "automation"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNo",
-    "title": "TechCrunch Disrupt 2026’s new Real World AI Stage features Nvidia, robots, and extinct animals ",
-    "url": "https://techcrunch.com/2026/09/02/techcrunch-disrupt-2026s-new-real-world-ai-stage-features-nvidia-robots-and-extinct-animals/",
-    "source": "TechCrunch",
-    "publishedAt": "2026-09-02T22:24:09.000Z",
     "keywords": [
       "robot"
     ],
