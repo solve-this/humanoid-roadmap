@@ -1,6 +1,31 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+    "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-03T22:58:50.000Z",
+    "keywords": [
+      "humanoid",
+      "robot"
+    ],
+    "relevanceScore": 0.3333333333333333,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+    "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-03T20:12:30.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
     "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
     "source": "The Robot Report",
@@ -3730,79 +3755,6 @@
     "url": "https://www.therobotreport.com/enovis-to-acquire-ecential-robotics-for-180m/",
     "source": "The Robot Report",
     "publishedAt": "2026-09-05T12:30:37.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNo",
-    "title": "XDOF, just 3 months out of stealth, is in talks for a Series B at a $1.2B valuation",
-    "url": "https://techcrunch.com/2026/09/04/xdof-just-three-months-out-of-stealth-is-in-talks-for-a-series-b-at-a-1-2b-valuation/",
-    "source": "TechCrunch",
-    "publishedAt": "2026-09-04T23:36:14.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "How FPGAs become the gatekeepers of physical AI security",
-    "url": "https://www.therobotreport.com/how-fpgas-become-the-gatekeepers-of-physical-ai-security/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-04T18:09:54.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNo",
-    "title": "No little kids allowed, and other new info about Tesla’s Cybercab",
-    "url": "https://techcrunch.com/2026/09/04/no-little-kids-allowed-and-other-new-info-about-teslas-cybercab/",
-    "source": "TechCrunch",
-    "publishedAt": "2026-09-04T16:51:23.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVj",
-    "title": "Video Friday: Digit Redecorates",
-    "url": "https://spectrum.ieee.org/video-friday-agility-robotics-digit",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-09-04T16:00:05.000Z",
-    "keywords": [
-      "humanoid",
-      "robot"
-    ],
-    "relevanceScore": 0.3333333333333333,
-    "sentiment": "positive"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Lyte raises $165M to help robots better sense their surroundings",
-    "url": "https://www.therobotreport.com/lyte-raises-165m-help-robots-better-sense-their-surroundings/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-04T14:32:52.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Robot.com partners with Sodexo to roll out more sidewalk delivery robots",
-    "url": "https://www.therobotreport.com/robot-com-partners-sodexo-rolls-out-more-sidewalk-delivery-robots/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-04T14:15:23.000Z",
     "keywords": [
       "robot"
     ],
