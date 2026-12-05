@@ -1,6 +1,44 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "title": "Put the right intelligence in the right place",
+    "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-04T23:33:53.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+    "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-04T19:25:21.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly9zcGVj",
+    "title": "Video Friday: The Robot You’ll Want to Hug",
+    "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "source": "IEEE Spectrum",
+    "publishedAt": "2026-12-04T17:00:01.000Z",
+    "keywords": [
+      "humanoid",
+      "robot",
+      "automation"
+    ],
+    "relevanceScore": 0.5,
+    "sentiment": "positive"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
     "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
     "source": "The Robot Report",
@@ -3706,55 +3744,6 @@
     "url": "https://www.therobotreport.com/eric-sivertson-discusses-fpgas-robot-security/",
     "source": "The Robot Report",
     "publishedAt": "2026-09-06T14:30:01.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Pressure sensors can help improve robotic gripping accuracy",
-    "url": "https://www.therobotreport.com/pressure-sensors-can-help-improve-robotic-gripping-accuracy/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-06T12:30:17.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "ARM Institute gets $90M for 10 projects to modernize military manufacturing",
-    "url": "https://www.therobotreport.com/arm-institute-gets-90m-for-10-projects-to-modernize-military-manufacturing/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-05T14:22:41.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVj",
-    "title": "Cyborg Roaches Can Stab You With Needles",
-    "url": "https://spectrum.ieee.org/cyborg-rescue-roach",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-09-05T13:00:04.000Z",
-    "keywords": [
-      "robot",
-      "automation"
-    ],
-    "relevanceScore": 0.3333333333333333,
-    "sentiment": "positive"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Enovis to acquire surgical tech provider eCential Robotics for $180M",
-    "url": "https://www.therobotreport.com/enovis-to-acquire-ecential-robotics-for-180m/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-05T12:30:37.000Z",
     "keywords": [
       "robot"
     ],
