@@ -3688,42 +3688,5 @@
     ],
     "relevanceScore": 0.16666666666666666,
     "sentiment": "negative"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Inbolt to discuss physical AI’s deployment problem at RoboBusiness",
-    "url": "https://www.therobotreport.com/inbolt-ceo-to-discuss-physical-ais-deployment-problem-at-robobusiness/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-07T14:00:13.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Agility Robotics reports $1.8M revenue ahead of humanoid SPAC",
-    "url": "https://www.therobotreport.com/agility-robotics-reports-18m-revenue-ahead-of-humanoid-spac/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-07T13:17:45.000Z",
-    "keywords": [
-      "humanoid",
-      "robot"
-    ],
-    "relevanceScore": 0.3333333333333333,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVj",
-    "title": "This Robot Will Draw Your Blood Now",
-    "url": "https://spectrum.ieee.org/blood-draw-robot-vitestro-aletta",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-09-07T13:00:01.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
   }
 ]
