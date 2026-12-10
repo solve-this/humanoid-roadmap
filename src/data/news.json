@@ -1,6 +1,42 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+    "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-10T16:27:27.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+    "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-09T23:29:14.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "title": "Inside Neuralink’s brain-controlled robot arm",
+    "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-09T19:41:35.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
     "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
     "source": "The Robot Report",
@@ -3579,90 +3615,5 @@
     ],
     "relevanceScore": 0.16666666666666666,
     "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVj",
-    "title": "Video Friday: Humanoid Robot Takes On Monkey Bars",
-    "url": "https://spectrum.ieee.org/video-friday-disaster-response-robots",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-09-11T15:30:04.000Z",
-    "keywords": [
-      "humanoid",
-      "robot"
-    ],
-    "relevanceScore": 0.3333333333333333,
-    "sentiment": "positive"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "How to select the right rack and pinion system for high-precision linear motion",
-    "url": "https://www.therobotreport.com/how-to-select-the-right-rack-and-pinion-system-for-high-precision-linear-motion/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-11T14:35:47.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "How drone developers are navigating changing regulatory landscapes to help farmers",
-    "url": "https://www.therobotreport.com/how-hylio-drone-developers-navigate-changing-regulatory-landscape-help-farmers/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-11T12:21:16.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Teradyne Robotics sues JAKA over 3 Universal Robots patents",
-    "url": "https://www.therobotreport.com/teradyne-robotics-sues-jaka-over-3-universal-robots-patents/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-10T22:14:26.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Swarmer to acquire Ukrainian UGV maker Ratel Robotics for up to $224M",
-    "url": "https://www.therobotreport.com/swarmer-to-acquire-ukrainian-ugv-maker-ratel-robotics-for-up-to-224m/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-10T20:10:22.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Comau automates picking, handling, and palletizing for Decathlon",
-    "url": "https://www.therobotreport.com/comau-automates-picking-handling-and-palletizing-for-decathlon/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-10T18:49:08.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVj",
-    "title": "Robots Are Learning to Feel",
-    "url": "https://spectrum.ieee.org/tactile-data-robots",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-09-10T18:22:35.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "positive"
   }
 ]
