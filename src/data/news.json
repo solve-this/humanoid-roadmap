@@ -3408,18 +3408,5 @@
     ],
     "relevanceScore": 0.3333333333333333,
     "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "What do you do with a humanoid robot when it breaks down?",
-    "url": "https://www.therobotreport.com/what-do-you-do-with-a-humanoid-robot-when-it-breaks-down/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-20T12:45:45.000Z",
-    "keywords": [
-      "humanoid",
-      "robot"
-    ],
-    "relevanceScore": 0.3333333333333333,
-    "sentiment": "neutral"
   }
 ]
