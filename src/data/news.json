@@ -3383,30 +3383,5 @@
     ],
     "relevanceScore": 0.16666666666666666,
     "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "IAC completes autonomous racing event at Laguna Seca",
-    "url": "https://www.therobotreport.com/iac-completes-autonomous-racing-event-at-laguna-seca/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-21T18:02:09.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Boston Dynamics opens Metaplant Application Center to train Atlas humanoids",
-    "url": "https://www.therobotreport.com/boston-dynamics-opens-metaplant-application-center-train-atlas-humanoid-robots/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-21T12:59:00.000Z",
-    "keywords": [
-      "humanoid",
-      "robot"
-    ],
-    "relevanceScore": 0.3333333333333333,
-    "sentiment": "neutral"
   }
 ]
