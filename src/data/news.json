@@ -1,6 +1,19 @@
 [
   {
     "id": "aHR0cHM6Ly9zcGVj",
+    "title": "Video Friday: Happy Robot Holidays 2026!",
+    "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+    "source": "IEEE Spectrum",
+    "publishedAt": "2026-12-25T17:00:02.000Z",
+    "keywords": [
+      "humanoid",
+      "robot"
+    ],
+    "relevanceScore": 0.3333333333333333,
+    "sentiment": "positive"
+  },
+  {
+    "id": "aHR0cHM6Ly9zcGVj",
     "title": "Humanoid Robots Take a Step Back From Legs",
     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
     "source": "IEEE Spectrum",
@@ -3088,18 +3101,6 @@
     "url": "https://www.therobotreport.com/asimovs-laws-are-not-enough-keep-robotics-ai-safe/",
     "source": "The Robot Report",
     "publishedAt": "2026-09-27T12:26:44.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "From 14 cities to 15,000: What it will take to scale robotaxis?",
-    "url": "https://www.therobotreport.com/from-14-cities-to-15000-what-it-will-take-to-scale-robotaxis/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-26T12:34:55.000Z",
     "keywords": [
       "robot"
     ],
