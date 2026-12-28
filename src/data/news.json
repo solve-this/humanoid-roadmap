@@ -3045,54 +3045,5 @@
     ],
     "relevanceScore": 0.5,
     "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9yb2Jv",
-    "title": "A Day in the Life of a Roboticist: Charlie Kemp",
-    "url": "https://robotsguide.com/learn/a-day-in-the-life-of-a-roboticist-charlie-kemp",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-09-28T21:48:56.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Gecko Robotics works with NVIDIA to add AI agent security and control",
-    "url": "https://www.therobotreport.com/gecko-robotics-works-with-nvidia-adds-ai-agent-security-and-control/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-28T17:41:32.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Robonomics on the threshold: Economic autonomy, smart cities, and crypto wallets for humanoids",
-    "url": "https://www.therobotreport.com/robotics-threshold-economic-autonomy-crypto-wallets-humanoids/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-28T13:56:56.000Z",
-    "keywords": [
-      "humanoid",
-      "robot"
-    ],
-    "relevanceScore": 0.3333333333333333,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Raise Robotics to discuss scaling field robots at RoboBusiness",
-    "url": "https://www.therobotreport.com/raise-robotics-discuss-scaling-field-robots-robobusiness/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-09-28T13:22:53.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
   }
 ]
