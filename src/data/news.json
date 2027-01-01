@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cu",
+    "title": "Is your organization ready for robots?",
+    "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+    "source": "The Robot Report",
+    "publishedAt": "2026-12-31T21:14:21.000Z",
+    "keywords": [
+      "robot"
+    ],
+    "relevanceScore": 0.16666666666666666,
+    "sentiment": "neutral"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
     "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
     "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
     "source": "The Robot Report",
@@ -2851,67 +2863,6 @@
     "url": "https://www.therobotreport.com/physical-ai-race-will-be-won-in-patent-office/",
     "source": "The Robot Report",
     "publishedAt": "2026-10-03T14:30:07.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Inside Omron’s next-generation LD mobile robots",
-    "url": "https://www.therobotreport.com/inside-omrons-next-generation-ld-mobile-robots/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-10-02T23:01:36.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Eli Lilly, Purdue to share field learnings on human robot interaction at RoboBusiness",
-    "url": "https://www.therobotreport.com/eli-lilly-purdue-to-share-field-learnings-on-human-robot-interaction-at-robobusiness/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-10-02T21:12:14.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Runway introduces Praxis-1 world action model for robotics",
-    "url": "https://www.therobotreport.com/runway-introduces-praxis-1-world-action-model-robotics/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-10-02T18:32:13.000Z",
-    "keywords": [
-      "robot"
-    ],
-    "relevanceScore": 0.16666666666666666,
-    "sentiment": "neutral"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVj",
-    "title": "Video Friday: Albatross Falls, Spins, Self-Rights, and Sails Away",
-    "url": "https://spectrum.ieee.org/video-friday-bioinspired-robotics",
-    "source": "IEEE Spectrum",
-    "publishedAt": "2026-10-02T16:30:02.000Z",
-    "keywords": [
-      "humanoid",
-      "robot"
-    ],
-    "relevanceScore": 0.3333333333333333,
-    "sentiment": "positive"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cu",
-    "title": "Calling robotics startups: Submissions for the 2026 Robotics Startup Radar close soon",
-    "url": "https://www.therobotreport.com/calling-all-robotics-startups-apply-now-2026-robotics-startup-radar/",
-    "source": "The Robot Report",
-    "publishedAt": "2026-10-02T14:00:59.000Z",
     "keywords": [
       "robot"
     ],
